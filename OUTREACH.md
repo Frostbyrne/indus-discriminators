@@ -3,6 +3,8 @@
 ## Filed
 | Date | Target | Item | URL | Status |
 |---|---|---|---|---|
+| 2026-12-07 | HarshInvader/open-indus | Discriminator calibration at Indus text length, 3 editions | https://github.com/HarshInvader/open-indus/issues/12 | open |
+| 2026-12-07 | Frostbyrne/indus-discriminators | v1.0 release | https://github.com/Frostbyrne/indus-discriminators/releases/tag/v1.0 | published |
 
 ## Drafts that need a human account or email (for the user or monitor to review)
 1. **Richard Sproat** (rws@xoba.com, per richardsproat.com).
