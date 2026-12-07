@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this calibration, please cite it as below."
+title: "indus-discriminators: length-matched calibration of writing-vs-nonlinguistic discriminators on short texts, with three Indus editions"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.0"
+date-released: "2026-12-07"
+url: "https://github.com/Frostbyrne/indus-discriminators"
+license: MIT
+keywords: [Indus script, Harappan, undeciphered scripts, conditional entropy, Sproat, Rao, Pictish, cuneiform, Linear B]

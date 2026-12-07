@@ -1,0 +1,5 @@
+data/raw/
+data/texts/
+data/cdli_seals.json
+data/cdli_lines.json
+__pycache__/

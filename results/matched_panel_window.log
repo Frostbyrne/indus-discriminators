@@ -1,0 +1,33 @@
+
+== indus_KP1979: n=1858 Cr=8.18 Ur=1.27 rep_ratio=0.612 (126/206) -> syllables
+  cuneiform_seals_sux    [writi] Cr 5.71 [5.48,5.90]  P(Cr<4.89)=0.00  Ur 1.30  rep_ratio 0.385  P(rep>0.10)=1.00  rep/token 0.0247  cls={'syllables': 300}
+  cuneiform_seals_akk    [writi] Cr 6.35 [6.14,6.58]  P(Cr<4.89)=0.00  Ur 1.32  rep_ratio 0.233  P(rep>0.10)=1.00  rep/token 0.0298  cls={'syllables': 300}
+  cuneiform_lines_sux    [writi] Cr 8.33 [8.10,8.53]  P(Cr<4.89)=0.00  Ur 1.43  rep_ratio 0.328  P(rep>0.10)=1.00  rep/token 0.0280  cls={'words': 300}
+  cuneiform_lines_akk    [writi] Cr 9.08 [8.83,9.34]  P(Cr<4.89)=0.00  Ur 1.54  rep_ratio 0.218  P(rep>0.10)=1.00  rep/token 0.0320  cls={'words': 300}
+  linearB_lines          [writi] Cr 14.41 [13.82,15.01]  P(Cr<4.89)=0.00  Ur 1.09  rep_ratio 0.184  P(rep>0.10)=1.00  rep/token 0.0383  cls={'letters': 171, 'syllables': 129}
+  chinese_tang_clauses   [writi] Cr 8.53 [8.36,8.66]  P(Cr<4.89)=0.00  Ur 1.55  rep_ratio 0.672  P(rep>0.10)=1.00  rep/token 0.0113  cls={'words': 300}
+  proto_cuneiform_lines  [proto] Cr 5.78 [5.62,5.92]  P(Cr<4.89)=0.00  Ur 1.95  rep_ratio 0.545  P(rep>0.10)=1.00  rep/token 0.0129  cls={'words': 300}
+  chess_openings         [nonli] Cr 5.62 [5.35,5.92]  P(Cr<4.89)=0.00  Ur 1.30  rep_ratio 0.000  P(rep>0.10)=0.00  rep/token 0.0007  cls={'syllables': 300}
+  music_bars_nottingham  [nonli] Cr 6.53 [6.00,7.05]  P(Cr<4.89)=0.00  Ur 1.07  rep_ratio 0.254  P(rep>0.10)=1.00  rep/token 0.2700  cls={'syllables': 57, 'letters': 243}
+
+== indus_IM77: n=1849 Cr=8.13 Ur=1.29 rep_ratio=0.652 (131/201) -> syllables
+  cuneiform_seals_sux    [writi] Cr 5.69 [5.48,5.90]  P(Cr<4.89)=0.00  Ur 1.31  rep_ratio 0.398  P(rep>0.10)=1.00  rep/token 0.0243  cls={'syllables': 300}
+  cuneiform_seals_akk    [writi] Cr 6.36 [6.12,6.57]  P(Cr<4.89)=0.00  Ur 1.32  rep_ratio 0.239  P(rep>0.10)=1.00  rep/token 0.0291  cls={'syllables': 299, 'words': 1}
+  cuneiform_lines_sux    [writi] Cr 8.28 [8.04,8.48]  P(Cr<4.89)=0.00  Ur 1.44  rep_ratio 0.335  P(rep>0.10)=1.00  rep/token 0.0277  cls={'words': 300}
+  cuneiform_lines_akk    [writi] Cr 9.06 [8.77,9.29]  P(Cr<4.89)=0.00  Ur 1.54  rep_ratio 0.221  P(rep>0.10)=1.00  rep/token 0.0313  cls={'words': 300}
+  linearB_lines          [writi] Cr 14.29 [13.73,14.95]  P(Cr<4.89)=0.00  Ur 1.09  rep_ratio 0.192  P(rep>0.10)=1.00  rep/token 0.0377  cls={'syllables': 165, 'letters': 135}
+  chinese_tang_clauses   [writi] Cr 8.56 [8.41,8.70]  P(Cr<4.89)=0.00  Ur 1.55  rep_ratio 0.677  P(rep>0.10)=1.00  rep/token 0.0111  cls={'words': 300}
+  proto_cuneiform_lines  [proto] Cr 5.76 [5.58,5.94]  P(Cr<4.89)=0.00  Ur 1.96  rep_ratio 0.547  P(rep>0.10)=1.00  rep/token 0.0124  cls={'words': 300}
+  chess_openings         [nonli] Cr 5.63 [5.31,5.90]  P(Cr<4.89)=0.00  Ur 1.31  rep_ratio 0.000  P(rep>0.10)=0.00  rep/token 0.0007  cls={'syllables': 299, 'words': 1}
+  music_bars_nottingham  [nonli] Cr 6.56 [6.08,7.18]  P(Cr<4.89)=0.00  Ur 1.07  rep_ratio 0.261  P(rep>0.10)=1.00  rep/token 0.2664  cls={'letters': 247, 'syllables': 53}
+
+== indus_ICIT: n=2290 Cr=7.04 Ur=1.54 rep_ratio=0.245 (25/102) -> words
+  cuneiform_seals_sux    [writi] Cr 5.78 [5.59,5.99]  P(Cr<4.89)=0.00  Ur 1.30  rep_ratio 0.416  P(rep>0.10)=1.00  rep/token 0.0230  cls={'syllables': 300}
+  cuneiform_seals_akk    [writi] Cr 6.44 [6.19,6.64]  P(Cr<4.89)=0.00  Ur 1.32  rep_ratio 0.250  P(rep>0.10)=1.00  rep/token 0.0273  cls={'syllables': 300}
+  cuneiform_lines_sux    [writi] Cr 8.41 [8.20,8.61]  P(Cr<4.89)=0.00  Ur 1.43  rep_ratio 0.345  P(rep>0.10)=1.00  rep/token 0.0261  cls={'words': 300}
+  cuneiform_lines_akk    [writi] Cr 9.13 [8.89,9.41]  P(Cr<4.89)=0.00  Ur 1.54  rep_ratio 0.232  P(rep>0.10)=1.00  rep/token 0.0294  cls={'words': 300}
+  linearB_lines          [writi] Cr 14.68 [14.24,15.25]  P(Cr<4.89)=0.00  Ur 1.09  rep_ratio 0.195  P(rep>0.10)=1.00  rep/token 0.0354  cls={'syllables': 136, 'letters': 164}
+  chinese_tang_clauses   [writi] Cr 8.73 [8.59,8.86]  P(Cr<4.89)=0.00  Ur 1.55  rep_ratio 0.684  P(rep>0.10)=1.00  rep/token 0.0106  cls={'words': 300}
+  proto_cuneiform_lines  [proto] Cr 5.71 [5.58,5.87]  P(Cr<4.89)=0.00  Ur 1.99  rep_ratio 0.556  P(rep>0.10)=1.00  rep/token 0.0117  cls={'words': 300}
+  chess_openings         [nonli] Cr 5.72 [5.44,5.98]  P(Cr<4.89)=0.00  Ur 1.31  rep_ratio 0.000  P(rep>0.10)=0.00  rep/token 0.0006  cls={'syllables': 299, 'words': 1}
+  music_bars_nottingham  [nonli] Cr 7.38 [6.92,7.84]  P(Cr<4.89)=0.00  Ur 1.03  rep_ratio 0.273  P(rep>0.10)=1.00  rep/token 0.2558  cls={'letters': 300}
