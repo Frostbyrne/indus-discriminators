@@ -1,5 +1,7 @@
 # indus-discriminators
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011780.svg)](https://doi.org/10.5281/zenodo.25011780)
+
 **At Indus text lengths, the published writing-vs-nonlinguistic discriminators do not discriminate.** This repository runs a length-matched calibration of the Rao 2009 (conditional entropy), Lee 2010 (Cr/Ur decision tree) and Sproat 2014 (repetition ratio) measures on short texts in real writing systems and in non-linguistic systems. Every Indus statistic is replicated on three independent editions (Koskenniemi–Parpola 1979, Mahadevan 1977, ICIT).
 
 Write-up: **https://frostbyrne.github.io/indus-discriminators/**
